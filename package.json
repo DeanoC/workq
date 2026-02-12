@@ -1,0 +1,17 @@
+{
+  "name": "@deanoc/workq",
+  "version": "0.1.0",
+  "description": "JSON CLI work queue broker with lock-safe claim semantics",
+  "type": "commonjs",
+  "bin": {
+    "workq": "bin/workq.js"
+  },
+  "scripts": {
+    "smoke": "./test/smoke.sh",
+    "help": "node bin/workq.js help"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  }
+}
